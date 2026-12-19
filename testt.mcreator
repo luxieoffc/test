@@ -1,14 +1,36 @@
 {
-  "mod_elements": [],
+  "mod_elements": [
+    {
+      "name": "Testblock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "testblock",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/testt/loot_table/blocks/testblock.json",
+          "src/main/resources/assets/testt/models/item/testblock.json",
+          "src/main/resources/assets/testt/models/block/testblock.json",
+          "src/main/resources/assets/testt/blockstates/testblock.json",
+          "src/main/resources/assets/testt/items/testblock.json",
+          "src/main/java/net/mcreator/testt/block/TestblockBlock.java"
+        ]
+      }
+    }
+  ],
   "variable_elements": [],
   "sound_elements": [],
   "tag_elements": {},
   "tab_element_order": {},
   "language_map": {
-    "en_us": {}
+    "en_us": {
+      "item.testt.testblock": "Testblock"
+    }
   },
   "metadata": {
     "files": [
+      "src/main/java/net/mcreator/testt/init/TesttModBlocks.java",
+      "src/main/java/net/mcreator/testt/init/TesttModItems.java",
       "src/main/resources/pack.mcmeta",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/java/net/mcreator/testt/TesttMod.java"
